@@ -2,6 +2,7 @@ manifest:
   remotes:
     - name: zmkfork
       url-base: https://github.com/zheltobryukh
+  # Mouse support backport lives in the user's ZMK fork.
   projects:
     - name: zmk
       remote: zmkfork
